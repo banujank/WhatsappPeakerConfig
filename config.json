@@ -1,4 +1,4 @@
 {
-  "payload": "{\"features\":{},\"version\":1,\"issuedAt\":\"2026-12-04T07:30:35.858Z\"}",
-  "signature": "/ny8JbunQ+MfCXxVDqfJTGzyrb6VK/IchmT5PUQ1ujw2dUhDxwzLsI7/4K1wHwzxpxvDghoS50lg92pilbWTAQ=="
+  "payload": "{\"features\":{\"listen\":{\"enabled\":false}},\"message\":\"Voice playback is paused for a check.\",\"version\":1,\"issuedAt\":\"2026-12-04T07:43:38.630Z\"}",
+  "signature": "Tz0Syp4zmxl3i8VOj6x8PcDoydavYpU0bYfG1G4unz43kSscKgjeODawtLUKvkxcd8Cwy3tv8k+EjT6fzTQ1NQ=="
 }

@@ -1,1 +1,1 @@
-{ "features": {} }
+{ "features": { "listen": { "enabled": false } }, "message": "Voice playback is paused for a check." }
